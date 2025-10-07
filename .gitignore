@@ -1,0 +1,209 @@
+# ==========================================
+# SECURITY - SENSITIVE FILES (NEVER COMMIT)
+# ==========================================
+# Environment Files (ALL PROJECTS)
+.env
+.env.*
+**/.env
+**/.env.*
+# Encryption Keys
+**/encryption_key.key
+**/*_key.key
+**/private_key.pem
+**/public_key.pem
+# API Keys and Secrets
+**/secrets.json
+**/credentials.json
+**/*_secrets.*
+**/*_credentials.*
+
+# ==========================================
+# PYTHON / DJANGO BACKEND
+# ==========================================
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
+
+# Python Cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Django
+backend/db.sqlite3
+backend/media/
+backend/uploads/
+backend/staticfiles/
+backend/core/migrations/0*.py
+!backend/core/migrations/__init__.py
+
+# Backend Sensitive Files (CRITICAL)
+backend/.env
+backend/.env.local
+backend/.dockerignore
+backend/.railwayignore
+backend/.slugignore
+backend/encryption_key.key
+
+# ML Models and Training Data (PROPRIETARY)
+backend/core/*.h5
+backend/core/*.pkl
+backend/core/*.joblib
+backend/apps/ml_engine/models/*.h5
+backend/apps/ml_engine/models/*.pkl
+fingerprint_classification_model/
+**/models/*.h5
+**/models/*.pkl
+
+# Media and User Uploads (SENSITIVE)
+backend/media/media_root/uploads/fingerprints/
+backend/media/media_root/uploads/
+**/uploads/fingerprints/
+**/media/uploads/
+
+# ==========================================
+# NODE.JS / NEXT.JS FRONTEND
+# ==========================================
+# Dependencies
+**/node_modules/
+**/.pnp
+**/.pnp.*
+**/.yarn/*
+!**/.yarn/patches
+!**/.yarn/plugins
+!**/.yarn/releases
+!**/.yarn/versions
+
+# Production builds
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Frontend Sensitive Files (CRITICAL)
+frontend/.env.local
+frontend/.env.production
+
+# Testing
+frontend/coverage/
+frontend/.nyc_output
+
+# Logs
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# TypeScript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Vercel
+frontend/.vercel/
+
+# ==========================================
+# KIOSK SCANNER APPLICATION
+# ==========================================
+# Scanner Sensitive Files (CRITICAL)
+kiosk-scanner-app/.env
+kiosk-scanner-app/.env.example
+
+# Biometric Data (HIGHLY SENSITIVE - NEVER COMMIT)
+kiosk-scanner-app/captured_fingerprint_*
+kiosk-scanner-app/**/*.raw
+kiosk-scanner-app/**/*.png
+kiosk-scanner-app/fingerprint_*.raw
+kiosk-scanner-app/debug_raw_fingerprint.raw
+kiosk-scanner-app/save_fingerprint.py
+
+# DigitalPersona SDK (PROPRIETARY)
+kiosk-scanner-app/sdk/
+kiosk-scanner-app/sdk/**/*
+
+# Logs and Temporary Files
+kiosk-scanner-app/logs/
+kiosk-scanner-app/*.log
+kiosk-scanner-app/fingerprint_scanner.log
+kiosk-scanner-app/temp/
+kiosk-scanner-app/tmp/
+
+# SSL Certificates (SENSITIVE)
+kiosk-scanner-app/certs/
+**/ssl/
+**/certificates/
+
+# ==========================================
+# DEVELOPMENT & SYSTEM FILES
+# ==========================================
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# ==========================================
+# ADDITIONAL SECURITY PATTERNS
+# ==========================================
+# Any file with sensitive patterns
+**/*secret*
+**/*password*
+**/*token*
+**/*credential*
+**/*private*
+**/*key*
+
+# Database dumps
+*.sql
+*.dump
+*.db
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Configuration overrides
+**/local_settings.py
+**/settings_local.py
+**/config_local.*
+
+# Docker sensitive files
+**/docker-compose.override.yml
+**/Dockerfile.local
+
+# Security documentation (contains sensitive file paths)
+SECURITY_AUDIT.md
